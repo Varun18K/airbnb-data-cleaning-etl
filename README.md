@@ -21,7 +21,7 @@ Founded in 2008, Airbnb operates worldwide and allows users to book unique accom
 
 This project uses the **New York City Airbnb Open Data** dataset containing information about Airbnb listings in New York City.
 
-The dataset includes approximately **99,000+ listings** with information such as:
+The dataset includes approximately **100000+ listings** with information such as:
 
 - Property name
 - Host information
