@@ -1,103 +1,100 @@
- 
-# Airbnb Data Cleaning ETL using Python & Pandas
+# Airbnb Data Cleaning using Python & Pandas
 
-## 📌 Project Overview
+## 📌 Overview
 
-This project demonstrates an end-to-end data cleaning pipeline using Python and Pandas on the Airbnb Open Data dataset.
-
-The objective was to transform raw, inconsistent Airbnb listing data into a clean, structured, and analysis-ready dataset by following ETL (Extract, Transform, Load) principles commonly used in Data Engineering.
+This project demonstrates the data cleaning and preprocessing of the **New York City Airbnb Open Data** dataset using **Python** and **Pandas**. The primary objective was to improve data quality by identifying and resolving common issues such as missing values, duplicate records, inconsistent formatting, and incorrect data types, resulting in a clean dataset ready for analysis.
 
 ---
 
 ## 📂 Dataset
 
-### About Airbnb
+The project uses the **New York City Airbnb Open Data** dataset, which contains approximately **99,000+ Airbnb listings**.
 
-Airbnb is an online marketplace that connects people looking for accommodation with hosts offering homes, apartments, or rooms for short-term stays.
+The dataset includes information such as:
 
-Founded in 2008, Airbnb operates worldwide and allows users to book unique accommodations and travel experiences.
+* Listing Name
+* Host Details
+* Neighbourhood
+* Room Type
+* Price
+* Service Fee
+* Minimum Nights
+* Number of Reviews
+* Construction Year
+* Latitude & Longitude
 
-### Dataset Description
-
-This project uses the **New York City Airbnb Open Data** dataset containing information about Airbnb listings in New York City.
-
-The dataset includes approximately **100000+ listings** with information such as:
-
-- Property name
-- Host information
-- Neighbourhood
-- Room type
-- Price
-- Service fee
-- Minimum nights
-- Number of reviews
-- Construction year
-- Geographic coordinates
-
-The dataset intentionally contains missing values, duplicate records, inconsistent formatting, and incorrect data types, making it suitable for practicing real-world data cleaning techniques.
+This dataset contains several real-world data quality issues, making it suitable for practicing data preprocessing techniques.
 
 ---
 
-## 🛠 Tools Used
+## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- Google Colab
-- Git
-- GitHub
+* Python
+* Pandas
+* Google Colab
+* Git
+* GitHub
 
 ---
 
-## 🧹 Data Cleaning Performed
+## 🧹 Data Cleaning Process
 
-- Renamed column names
-- Removed duplicate records
-- Reset DataFrame index
-- Standardized text values
-- Cleaned currency columns
-- Converted data types
-- Removed constant columns
-- Removed invalid records
-- Handled missing values
-- Exported cleaned dataset
+The following preprocessing steps were performed:
+
+* Renamed columns for better readability and consistency
+* Removed duplicate records
+* Handled missing values
+* Standardized text formatting
+* Cleaned currency columns by removing symbols and separators
+* Converted columns to appropriate data types
+* Removed unnecessary columns
+* Filtered invalid records
+* Reset the DataFrame index
+* Exported the cleaned dataset for further analysis
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-airbnb-data-cleaning-etl/
+airbnb-data-cleaning/
 │
-├── data/
-│   ├── raw/
-│   └── cleaned/
+├── dataset/
+│   ├── Airbnb_Open_Data.csv
+│   └── Airbnb_Cleaned.csv
 │
-├── notebooks/
+├── notebook/
+│   └── Airbnb_Data_Cleaning.ipynb
 │
 ├── screenshots/
 │
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ---
 
-## 🚀 Skills Demonstrated
-
-- Data Cleaning
-- Data Validation
-- ETL Concepts
-- Pandas
-- Data Quality
-- Git & GitHub
 
 ---
 
-## 📈 Future Improvements
+## 📌 Outcome
 
-- Exploratory Data Analysis (EDA)
-- Load cleaned data into MySQL
-- SQL analysis
-- Power BI Dashboard
-- Automated ETL pipeline using Python scripts
+The raw Airbnb dataset was transformed into a clean and structured dataset suitable for exploratory data analysis, visualization, or machine learning workflows. This project demonstrates practical experience in preparing real-world datasets for downstream analytical tasks.
+
+---
+
+## 🔮 Future Enhancements
+
+* Perform Exploratory Data Analysis (EDA)
+* Import the cleaned dataset into MySQL for SQL-based analysis
+* Automate the data cleaning workflow using reusable Python scripts
+
+---
+
+## 👨‍💻 Author
+
+**Varun Prabhakar Karle**
+
+Computer Engineering Graduate | Aspiring Data Engineer
+
+**Skills:** SQL • Python • Pandas • MySQL • Power BI • AWS • Linux
